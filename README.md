@@ -1,11 +1,4 @@
-# Machine-Learning-with-Python ![GitHub stars](https://img.shields.io/github/stars/devAmoghS/Machine-Learning-with-Python?style=for-the-badge)  ![GitHub forks](https://img.shields.io/github/forks/devAmoghS/Machine-Learning-with-Python?label=Forks&style=for-the-badge)
 
-## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=devAmoghS/Machine-Learning-with-Python&type=Date)](https://star-history.com/#devAmoghS/Machine-Learning-with-Python&Date)
-
-
-![alt text](https://media.istockphoto.com/vectors/machine-learning-3-step-infographic-artificial-intelligence-machine-vector-id962219860?k=6&m=962219860&s=612x612&w=0&h=yricYyUqZbILMHp3IvtenS3xbRDhu1w1u5kk2az5tbo=)
 
 ## Small scale machine learning projects to understand the core concepts (order: oldest to newest)
 * Topic Modelling using **Latent Dirichlet Allocation** with newsgroups20 dataset, implemented with Python and Scikit-Learn
@@ -69,17 +62,17 @@ The following NEW packages will be INSTALLED:
     libffi:          3.2.1-hd88cf55_4       
     libgcc-ng:       8.2.0-hdf63c60_1       
     libstdcxx-ng:    8.2.0-hdf63c60_1       
-    ncurses:         6.1-he6710b0_1         
+    ncurses:         6.1-he6710b0_0         
     openssl:         1.0.2p-h14c3975_0      
     pip:             10.0.1-py35_0          
-    python:          3.5.6-hc3d631a_0       
-    readline:        7.0-h7b6447c_5         
-    setuptools:      40.2.0-py35_0          
-    sqlite:          3.26.0-h7b6447c_0      
-    tk:              8.6.8-hbc83047_0       
-    wheel:           0.31.1-py35_0          
-    xz:              5.2.4-h14c3975_4       
-    zlib:            1.2.11-h7b6447c_3      
+    python:           3.5.6-hc3d631a_0       
+    readline:         7.0-h7b6447c_5         
+    setuptools:       40.2.0-py35_0          
+    sqlite:           3.26.0-h7b6447c_0      
+    tk:               8.6.8-hbc83047_0       
+    wheel:            0.31.1-py35_0          
+    xz:               5.2.4-h14c3975_4       
+    zlib:             1.2.11-h7b6447c_3      
 
 Proceed ([y]/n)?  *Press y*
 
@@ -120,7 +113,7 @@ Executing transaction: done
     libffi                    3.2.1                hd88cf55_4  
     libgcc-ng                 8.2.0                hdf63c60_1  
     libstdcxx-ng              8.2.0                hdf63c60_1  
-    ncurses                   6.1                  he6710b0_1  
+    ncurses                   6.1                  he6710b0_0  
     openssl                   1.0.2p               h14c3975_0  
     pip                       10.0.1                   py35_0  
     python                    3.5.6                hc3d631a_0  
@@ -129,7 +122,7 @@ Executing transaction: done
     sqlite                    3.26.0               h7b6447c_0  
     tk                        8.6.8                hbc83047_0  
     wheel                     0.31.1                   py35_0  
-    xz                        5.2.4                h14c3975_4  
+    xz                        5.2.4               h14c3975_4  
     zlib                      1.2.11               h7b6447c_3 
     ```
 
@@ -140,7 +133,7 @@ Executing transaction: done
     ```
     
 5. In case you are not able to install the packages or getting `PackagesNotFoundError`
-Use the following command ` conda install -c conda-forge *list of packages separated by space*`. For more info, refer issue [#3](https://github.com/devAmoghS/Machine-Learning-with-Python/issues/3) **Unable to install requirements**
+Use the following command ` conda install -c conda-forge *list of packages separated by space*`. For more info, refer issue [#3](https://github.com/withloue/Python-ML-Algorithms/issues/3) **Unable to install requirements**
 
 
 ## How good is the code ?
